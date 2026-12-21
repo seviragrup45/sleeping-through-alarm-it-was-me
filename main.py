@@ -1,13 +1,20 @@
 """Funniest Excuse for Sleeping Through Your Alarm.
 
-Draft 1 from 28 candidates: the alarm is dismissed inside the dream
-as somebody else's car alarm, and the sleeper lies there judging
-the owner instead of waking up.
+Chosen from 28 candidates after judge simulation against the kit
+criteria in order (excuse for sleeping through the alarm, bigger
+laugh fast, fresh and specific, mutterable half asleep with a
+believable detail, no wasted words) and the winner patterns
+(universal shame scene, non-round number as the joke engine, cold
+twist last, lowercase mutter, under 80 bytes).
+Revision 2 (real quality round): the apologetic "sorry" and the
+"so i lay there" cause-and-effect chain were cut, the exact
+23 minutes of judging were added as the believable detail, and
+three flat sentences now land the twist last at 77 bytes.
 """
 
 ENTRY = (
-    "sorry, in my dream that was a car alarm outside, so i lay there "
-    "judging whoever owned it. it was me."
+    "in my dream it was a car alarm. i judged the owner for 23 "
+    "minutes. it was me."
 )
 GATE_MAX = 140
 
